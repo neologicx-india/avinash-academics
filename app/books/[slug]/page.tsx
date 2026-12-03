@@ -144,20 +144,19 @@ export default async function BookDetailPage({
           <aside className="detail-aside">
             <div className="space-y-6">
               {/* 3D Realistic Book Cover Showcase */}
-              <div className="relative aspect-[1028/1408] w-full max-w-[260px] mx-auto p-3.5 rounded-sm bg-gradient-to-b from-[#faf8f3] via-[#f3eee3] to-[#e8e1d2] border border-[#dcd4c3] shadow-md flex items-center justify-center">
-                <div className="relative h-full w-auto aspect-[1028/1408] max-w-full drop-shadow-[0_12px_24px_rgba(20,15,10,0.2)]">
+              <div className="relative aspect-[1028/1408] w-full max-w-[260px] mx-auto rounded-sm bg-gradient-to-b from-[#faf8f3] via-[#f3eee3] to-[#e8e1d2] border border-[#dcd4c3] shadow-md overflow-hidden">
+                <div className="absolute inset-3.5 flex items-center justify-center">
                   {/* Book Cover Image with exact dimensions */}
                   <Image
                     src={book.coverImage}
                     alt={`${book.title} - ${book.semester}`}
                     width={book.coverWidth}
                     height={book.coverHeight}
-                    className="h-full w-auto object-contain rounded-[2px] ring-1 ring-black/10"
+                    sizes="260px"
+                    className="max-w-full max-h-full w-auto h-auto object-contain rounded-[2px] shadow-[0_12px_24px_rgba(20,15,10,0.22)] ring-1 ring-black/10"
                     priority
                     quality={95}
                   />
-                  {/* Spine Crease Highlight */}
-                  <div className="absolute inset-y-0 left-0 w-[4px] bg-gradient-to-r from-black/25 via-white/10 to-transparent pointer-events-none rounded-l-[2px]" />
                 </div>
               </div>
 

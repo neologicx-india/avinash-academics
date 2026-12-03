@@ -42,30 +42,24 @@ function BookCard({ book, index }: { book: BookVolume; index: number }) {
           {/* 3D Book Showcase Stage with natural dimensions */}
           <Link
             href={`/books/${book.slug}`}
-            className="group/cover block relative w-full aspect-[1028/1408] mb-4 p-3.5 rounded-sm bg-gradient-to-b from-[#faf8f3] via-[#f3eee3] to-[#e8e1d2] border border-[#dcd4c3] overflow-hidden flex items-center justify-center cursor-pointer transition-all duration-300 hover:border-[var(--rust)]/60 hover:shadow-md"
+            className="group/cover block relative w-full aspect-[1028/1408] mb-4 rounded-sm bg-gradient-to-b from-[#faf8f3] via-[#f3eee3] to-[#e8e1d2] border border-[#dcd4c3] overflow-hidden cursor-pointer transition-all duration-300 hover:border-[var(--rust)]/60 hover:shadow-md"
             title={`View ${book.title}`}
           >
             {/* Archival micro texture */}
             <div className="absolute inset-0 bg-[radial-gradient(#1a1814_0.75px,transparent_0.75px)] [background-size:12px_12px] opacity-[0.03] pointer-events-none" />
 
             {/* Centered Realistic 3D Book */}
-            <div className="relative w-full h-full flex items-center justify-center">
-              <div className="relative h-full w-auto aspect-[1028/1408] max-w-full transition-transform duration-300 ease-out group-hover/cover:-translate-y-1.5 group-hover/cover:scale-[1.02]">
-                {/* Book drop shadow */}
-                <div className="absolute inset-0 bg-black/25 blur-md translate-y-2.5 scale-[0.96] rounded-[2px] transition-all duration-300 group-hover/cover:blur-lg group-hover/cover:translate-y-4 group-hover/cover:scale-[0.98] group-hover/cover:bg-black/30" />
-
-                {/* Book Cover Image */}
-                <Image
-                  src={book.coverImage}
-                  alt={`${book.title} - ${book.semester}`}
-                  width={book.coverWidth}
-                  height={book.coverHeight}
-                  className="relative z-10 h-full w-auto object-contain rounded-[2px] shadow-[0_4px_12px_rgba(0,0,0,0.15)] ring-1 ring-black/10"
-                  sizes="(max-width: 640px) 90vw, (max-width: 1024px) 45vw, 30vw"
-                  quality={92}
-                  priority={book.semesterNumber <= 3}
-                />
-              </div>
+            <div className="absolute inset-3.5 flex items-center justify-center">
+              <Image
+                src={book.coverImage}
+                alt={`${book.title} - ${book.semester}`}
+                width={book.coverWidth}
+                height={book.coverHeight}
+                className="max-w-full max-h-full w-auto h-auto object-contain rounded-[2px] shadow-[0_10px_22px_rgba(20,15,10,0.22)] ring-1 ring-black/10 transition-transform duration-300 ease-out group-hover/cover:-translate-y-1.5 group-hover/cover:scale-[1.02]"
+                sizes="(max-width: 640px) 90vw, (max-width: 1024px) 45vw, 30vw"
+                quality={92}
+                priority={book.semesterNumber <= 3}
+              />
             </div>
 
             {/* Hover hint tag */}

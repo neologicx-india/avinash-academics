@@ -126,7 +126,7 @@ export function TestimonialsSlider() {
                           title={`${item.name} — ${item.credential}`}
                           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                           allowFullScreen
-                          className="w-full h-full border-0"
+                          className="absolute inset-0 w-full h-full border-0"
                         />
                         <button
                           type="button"
@@ -142,13 +142,13 @@ export function TestimonialsSlider() {
                       <button
                         type="button"
                         onClick={() => setPlayingId(item.id)}
-                        className="group/play relative w-full h-full block text-left cursor-pointer"
+                        className="group/play absolute inset-0 w-full h-full block text-left cursor-pointer"
                         aria-label={`Play video testimonial by ${item.name}`}
                       >
                         <img
                           src={`https://i.ytimg.com/vi/${item.id}/hq2.jpg`}
                           alt={`${item.name} — ${item.credential}`}
-                          className="w-full h-full object-cover object-center transition-transform duration-500 group-hover/play:scale-105"
+                          className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover/play:scale-105"
                           loading="lazy"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent transition-opacity duration-300 group-hover/play:opacity-90" />
