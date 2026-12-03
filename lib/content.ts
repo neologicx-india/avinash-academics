@@ -382,6 +382,40 @@ export const books: BookVolume[] = [
   },
 ];
 
+export interface TestimonialVideo {
+  id: string;
+  name: string;
+  credential: string;
+  youtubeUrl: string;
+}
+
+export const testimonials: TestimonialVideo[] = [
+  {
+    id: "bhz2v7Pa4mQ",
+    name: "Ruchi Kulchania",
+    credential: "JRF, NET & Ph.D. Scholar",
+    youtubeUrl: "https://youtube.com/shorts/bhz2v7Pa4mQ?si=U0sGxsKtJRFF5XkL",
+  },
+  {
+    id: "NDnriVRRuyk",
+    name: "Bhavya Pahuja",
+    credential: "Ph.D. Scholar, Central University of Gujarat · NET Qualified",
+    youtubeUrl: "https://youtube.com/shorts/NDnriVRRuyk?si=CRqWjN8MVE0WyIrd",
+  },
+  {
+    id: "akfC6lLBfww",
+    name: "Kajol Chaudhary",
+    credential: "Ph.D. Scholar · NET Qualified",
+    youtubeUrl: "https://youtube.com/shorts/akfC6lLBfww?si=sCxp_wqt85oRwdPM",
+  },
+  {
+    id: "5jaywEUmBks",
+    name: "Usha Charan",
+    credential: "Assistant Professor in English, RPSC 2023",
+    youtubeUrl: "https://youtube.com/shorts/5jaywEUmBks?si=714e_Pm8OR_C1XRf",
+  },
+];
+
 export const navItems = [
   ["About", "/about"],
   ["Books", "/books"],

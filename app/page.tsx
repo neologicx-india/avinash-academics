@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight, Download } from "lucide-react";
 import { Reveal } from "@/components/reveal";
 import { BooksSlider } from "@/components/books-slider";
+import { TestimonialsSlider } from "@/components/testimonials-slider";
 
 export default function Home() {
   return (
@@ -171,8 +172,29 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── Contact / Enquiries ── */}
+      {/* ── Testimonials ── */}
       <section className="section">
+        <div className="container !max-w-7xl">
+          <Reveal>
+            <div className="text-center mx-auto max-w-2xl mb-12">
+              <div className="eyebrow">Mentorship &amp; Academic Guidance</div>
+              <h2 className="section-title">Testimonials</h2>
+              <p className="body-copy mt-4 mx-auto">
+                Reflections from research scholars, NET/JRF qualifiers, and
+                faculty members mentored across coursework, competitive
+                preparation, and doctoral research.
+              </p>
+            </div>
+          </Reveal>
+
+          <Reveal delay={0.15}>
+            <TestimonialsSlider />
+          </Reveal>
+        </div>
+      </section>
+
+      {/* ── Contact / Enquiries ── */}
+      <section className="section section-tint">
         <div className="container">
           <div className="zigzag zigzag-reverse">
             <Reveal>

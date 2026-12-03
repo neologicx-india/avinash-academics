@@ -928,18 +928,22 @@ p {
 }
 
 /* ─── Swiper Slider Custom Styling ─── */
-.books-swiper-wrapper {
+.books-swiper-wrapper,
+.testimonials-swiper-wrapper {
   overflow: hidden !important;
 }
-.books-swiper-wrapper .swiper {
+.books-swiper-wrapper .swiper,
+.testimonials-swiper-wrapper .swiper {
   overflow: hidden !important;
   padding: 8px 4px 16px !important;
 }
-.books-swiper-wrapper .swiper-slide {
+.books-swiper-wrapper .swiper-slide,
+.testimonials-swiper-wrapper .swiper-slide {
   height: auto !important;
   display: flex !important;
 }
-.books-swiper-pagination .swiper-pagination-bullet {
+.books-swiper-pagination .swiper-pagination-bullet,
+.testimonials-swiper-pagination .swiper-pagination-bullet {
   width: 8px;
   height: 8px;
   background: var(--line) !important;
@@ -949,7 +953,8 @@ p {
   margin: 0 4px !important;
   cursor: pointer !important;
 }
-.books-swiper-pagination .swiper-pagination-bullet-active {
+.books-swiper-pagination .swiper-pagination-bullet-active,
+.testimonials-swiper-pagination .swiper-pagination-bullet-active {
   width: 28px !important;
   border-radius: 9999px !important;
   background: var(--rust) !important;
